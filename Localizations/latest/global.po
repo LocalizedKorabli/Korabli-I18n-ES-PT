@@ -1486,19 +1486,19 @@ msgid "IDS_ACHIEVEMENT_CONDITION_PCOC026_TITLE"
 msgstr "Inflige daño"
 
 msgid "IDS_ACHIEVEMENT_CONDITION_PCOC027_DESCRIPTION"
-msgstr "Inflige 60 000 uds. de daño desde una distancia de 10 km o más"
+msgstr "Inflige 60 000 uds. de daño desde una distancia de 10 km o más"
 
 msgid "IDS_ACHIEVEMENT_CONDITION_PCOC027_TITLE"
 msgstr "Inflige daño"
 
 msgid "IDS_ACHIEVEMENT_CONDITION_PCOC028_DESCRIPTION"
-msgstr "Inflige 70 000 uds. de daño desde una distancia de 10 km o más"
+msgstr "Inflige 70 000 uds. de daño desde una distancia de 10 km o más"
 
 msgid "IDS_ACHIEVEMENT_CONDITION_PCOC028_TITLE"
 msgstr "Inflige daño"
 
 msgid "IDS_ACHIEVEMENT_CONDITION_PCOC029_DESCRIPTION"
-msgstr "Inflige 90 000 uds. de daño desde una distancia de 10 km o más"
+msgstr "Inflige 90 000 uds. de daño desde una distancia de 10 km o más"
 
 msgid "IDS_ACHIEVEMENT_CONDITION_PCOC029_TITLE"
 msgstr "Inflige daño"
@@ -6286,10 +6286,10 @@ msgid "IDS_ASSIGN_CREW"
 msgstr "Asignar comandante"
 
 msgid "IDS_ASSIGN_CREW_DENY_REASON_CURRENT_SHIP_IN_FORMATION"
-msgstr "El estado «Listo para luchar» está seleccionado. Haz clic en «No listo» para cambiar el comandante."
+msgstr "El estado «Listo para la batalla» está seleccionado. Haz clic en «No listo» para cambiar el comandante."
 
 msgid "IDS_ASSIGN_CREW_DENY_REASON_TARGET_SHIP_IN_FORMATION"
-msgstr "El estado «Listo para luchar» está seleccionado. Haz clic en «No listo» para asignar el comandante al barco."
+msgstr "El estado «Listo para la batalla» está seleccionado. Haz clic en «No listo» para asignar el comandante al barco."
 
 msgid "IDS_ASSIGN_CREW_HEADER"
 msgstr "Asignación del comandante"
@@ -14929,7 +14929,7 @@ msgid "IDS_CREW_DEMOBILIZE_FREE_TOOLTIP"
 msgstr "Se despedirá al comandante sin convertir su XP en XP de comandante de élite"
 
 msgid "IDS_CREW_EPIC_PROMOTE_DENY_REASON_IN_FORMATION"
-msgstr "El estado «Listo para luchar» está seleccionado. Haz clic en «No listo» para entregar el manual de comandante de élite."
+msgstr "El estado «Listo para la batalla» está seleccionado. Haz clic en «No listo» para entregar el manual de comandante de élite."
 
 msgid "IDS_CREW_EPIC_SKILL_DENIAL_ATTENTION_INFO"
 msgstr "La habilidad volverá a sus características básicas"
@@ -20805,7 +20805,7 @@ msgid "IDS_CREW_RANK_YUGOSLAVIA_9"
 msgstr "Admiral"
 
 msgid "IDS_CREW_RARE_PROMOTE_DENY_REASON_IN_FORMATION"
-msgstr "El estado «Listo para luchar» está seleccionado. Pulsa «No listo» para entregar un manual de comandante insólito."
+msgstr "El estado «Listo para la batalla» está seleccionado. Pulsa «No listo» para entregar un manual de comandante insólito."
 
 msgid "IDS_CREW_REDISTRIBUTE_PERKS"
 msgstr "REDISTRIBUIR"
@@ -22956,7 +22956,7 @@ msgid "IDS_DISABLING_AA_AND_ATBA_PREF_TOOLTIP_DESCRIPTION"
 msgstr "Desactivar las defensas AA y los cañones de la batería secundaria."
 
 msgid "IDS_DISASSIGN_CREW_DENY_REASON_IN_FORMATION"
-msgstr "El estado «Listo para luchar» está seleccionado. Haz clic en «No listo» para enviar el comandante a la reserva."
+msgstr "El estado «Listo para la batalla» está seleccionado. Haz clic en «No listo» para enviar el comandante a la reserva."
 
 msgid "IDS_DISCIPLINES"
 msgstr "Pruebas"
@@ -25554,7 +25554,7 @@ msgid "IDS_DOGTAG_PCNB009_NAME"
 msgstr "Ardilla"
 
 msgid "IDS_DOGTAG_PCNB010_DESCRIPTION"
-msgstr "<p>Los orígenes de los buldogs, unos perros fuertes, intrépidos y feroces, se remontan a la Inglaterra del siglo XIX, donde se criaban para el hostigamiento de toros (bull-baiting), un deporte sangriento que enfrentaba a los perros con un toro. Cuando se prohibió, la raza estuvo a punto de desaparecer, pero gracias a los esfuerzos por mantenerla, se conservó y se pasó de ser un perro agresivo a un compañero querido y leal.</p><p class=\"p_spacing\"> </p><p>En homenaje al evento «Bromas de la naturaleza».</p>"
+msgstr "<p>Los orígenes de los buldogs, unos perros fuertes, intrépidos y feroces, se remontan a la Inglaterra del siglo XIX, donde se criaban para el hostigamiento de toros (bull-baiting), un deporte sangriento que enfrentaba a los perros con un toro. Cuando se prohibió, la raza estuvo a punto de desaparecer, pero gracias a los esfuerzos por mantenerla, se conservó y se pasó de ser un perro agresivo a un compañero querido y leal.</p><p class=\"p_spacing\"> </p><p>En homenaje al evento «Bromas de la naturaleza».</p>"
 
 msgid "IDS_DOGTAG_PCNB010_NAME"
 msgstr "Buldog"
@@ -25572,7 +25572,7 @@ msgid "IDS_DOGTAG_PCNB012_NAME"
 msgstr "Tiburón con un tridente"
 
 msgid "IDS_DOGTAG_PCNB013_DESCRIPTION"
-msgstr "<p>Se cree que la primera domesticación de los felinos se llevó a cabo antes del 7000 a. C. Aunque los gatos han sido muy beneficiosos para los humanos gracias a su excelente capacidad para cazar roedores, muchas culturas han desarrollado supersticiones negativas en torno a estos animales.</p><p class=\"p_spacing\"> </p><p>En homenaje al evento «Bromas de la naturaleza».</p>"
+msgstr "<p>Se cree que la primera domesticación de los felinos se llevó a cabo antes del 7000 a. C. Aunque los gatos han sido muy beneficiosos para los humanos gracias a su excelente capacidad para cazar roedores, muchas culturas han desarrollado supersticiones negativas en torno a estos animales.</p><p class=\"p_spacing\"> </p><p>En homenaje al evento «Bromas de la naturaleza».</p>"
 
 msgid "IDS_DOGTAG_PCNB013_NAME"
 msgstr "Gato en un torpedo"
@@ -28096,7 +28096,7 @@ msgid "IDS_DOGTAG_PCNB442_NAME"
 msgstr "Karakum"
 
 msgid "IDS_DOGTAG_PCNB443_DESCRIPTION"
-msgstr "El Día Internacional del Perro es una festividad no oficial que se celebra el 2 de julio en varios países. Los perros fueron domesticados hace más de 15 000 años, y hoy en día existen alrededor de 400 razas criadas para diversos fines: caza, pastoreo de ganado, vigilancia, tracción de transporte, etc."
+msgstr "El Día Internacional del Perro es una festividad no oficial que se celebra el 2 de julio en varios países. Los perros fueron domesticados hace más de 15 000 años, y hoy en día existen alrededor de 400 razas criadas para diversos fines: caza, pastoreo de ganado, vigilancia, tracción de transporte, etc."
 
 msgid "IDS_DOGTAG_PCNB443_NAME"
 msgstr "Día Internacional del Perro"
@@ -33395,7 +33395,7 @@ msgid "IDS_FIREPROOF_RANK"
 msgstr "No puedes perder este rango."
 
 msgid "IDS_FIRE_CREW_DENY_REASON_IN_FORMATION"
-msgstr "El estado «Listo para luchar» está seleccionado. Haz clic en «No listo» para despedir al comandante."
+msgstr "El estado «Listo para la batalla» está seleccionado. Haz clic en «No listo» para despedir al comandante."
 
 msgid "IDS_FIRE_CREW_WILL_RECEIVE"
 msgstr "Recibirás"
@@ -34025,7 +34025,7 @@ msgid "IDS_FREE_POINTS"
 msgstr "Puntos no distribuidos:"
 
 msgid "IDS_FREE_SKILLPOINTS_DENY_REASON_IN_DIVISION"
-msgstr "El estado «Listo para luchar» está seleccionado. Haz clic en «No listo» para redistribuir las habilidades."
+msgstr "El estado «Listo para la batalla» está seleccionado. Haz clic en «No listo» para redistribuir las habilidades."
 
 msgid "IDS_FREE_SKILLPOINTS_LEFT"
 msgstr "Puntos de habilidad no distribuidos:"
@@ -37106,7 +37106,7 @@ msgid "IDS_HINT_CHECKBOX_FILTER_NATION_NOT_AVAILABLE_UNITED_KINGDOM"
 msgstr "Los barcos del Reino Unido no están disponibles."
 
 msgid "IDS_HINT_CHECKBOX_FILTER_NATION_NOT_AVAILABLE_USA"
-msgstr "Los barcos de los EE. UU. no están disponibles."
+msgstr "Los barcos de los EE. UU. no están disponibles."
 
 msgid "IDS_HINT_CHECKBOX_FILTER_NATION_PAN_AMERICA"
 msgstr "Mostrar barcos panamericanos"
@@ -39124,7 +39124,7 @@ msgid "IDS_LEARN_MORE_LABEL"
 msgstr "Más información"
 
 msgid "IDS_LEARN_SKILLS_DENY_REASON_IN_DIVISION"
-msgstr "El estado «Listo para luchar» está seleccionado. Haz clic en «No listo» para dominar habilidades."
+msgstr "El estado «Listo para la batalla» está seleccionado. Haz clic en «No listo» para dominar habilidades."
 
 msgid "IDS_LEARN_SKILLS_DENY_REASON_NOT_ENOUGH_POINTS"
 msgstr "No hay suficientes puntos de habilidad no distribuidos para dominar habilidades."
@@ -46619,7 +46619,7 @@ msgid "IDS_NEWBIE_QUESTS_DESC"
 msgstr "Completa tareas que te ayudarán a familiarizarte con el mundo de las batallas navales. Al finalizar el curso, ¡recibirás un barco nuevo!"
 
 msgid "IDS_NEWBIE_QUESTS_DIVISION_READY_BUTTON_HINT"
-msgstr "El estado «Listo para luchar» está seleccionado. Haz clic en «No listo» para ver las sugerencias."
+msgstr "El estado «Listo para la batalla» está seleccionado. Haz clic en «No listo» para ver las sugerencias."
 
 msgid "IDS_NEWBIE_QUESTS_DONE_DESC"
 msgstr "Has completado todas las tareas. ¡Tienes un barco nuevo a tu disposición: asume el mando y comienza a realizar nuevas misiones de combate!"
@@ -64610,7 +64610,7 @@ msgid "IDS_PBSS110"
 msgstr "Thrasher"
 
 msgid "IDS_PBSS110_DESCR"
-msgstr "Los submarinos de clase T de la Royal Navy se diseñaron en la década de 1930 para reemplazar las clases O, P y R. Los submarinos construidos durante la guerra se diferenciaban de sus homólogos construidos antes del conflicto por tener un casco soldado y un tubo lanzatorpedos adicional en la popa. El HMS Thrasher se construyó en el astillero de Cammell Laird en Birkenhead. Cuando estalló la Segunda Guerra Mundial, este submarino se trasladó al Mediterráneo, donde hundió 20 000 toneladas de barcos enemigos. En 1945, se asignó al teatro de guerra del Pacífico y allí hundió 24 barcos enemigos."
+msgstr "Los submarinos de clase T de la Royal Navy se diseñaron en la década de 1930 para reemplazar las clases O, P y R. Los submarinos construidos durante la guerra se diferenciaban de sus homólogos construidos antes del conflicto por tener un casco soldado y un tubo lanzatorpedos adicional en la popa. El HMS Thrasher se construyó en el astillero de Cammell Laird en Birkenhead. Cuando estalló la Segunda Guerra Mundial, este submarino se trasladó al Mediterráneo, donde hundió 20 000 toneladas de barcos enemigos. En 1945, se asignó al teatro de guerra del Pacífico y allí hundió 24 barcos enemigos."
 
 msgid "IDS_PBSS110_FULL"
 msgstr "Thrasher"
@@ -72747,7 +72747,7 @@ msgid "IDS_PCQC006_YAMAMOTO_NAME_QUOTES"
 msgstr "Yamamoto Isoroku"
 
 msgid "IDS_PCQC010_HALSEY_DESC"
-msgstr "El almirante William Frederick Halsey se convirtió en uno de los mayores promotores de la victoria Aliada en el Pacífico. Obtuvo un éxito crucial en la Batalla de Guadalcanal y dirigió la lucha por las islas Salomón, que acabaría abriendo el camino hacia Japón. Su frase «¡Golpea fuerte! ¡Golpea rápido! ¡Golpea a menudo!» se convirtió en el lema de la Armada de EE. UU. en el teatro del Pacífico."
+msgstr "El almirante William Frederick Halsey se convirtió en uno de los mayores promotores de la victoria Aliada en el Pacífico. Obtuvo un éxito crucial en la Batalla de Guadalcanal y dirigió la lucha por las islas Salomón, que acabaría abriendo el camino hacia Japón. Su frase «¡Golpea fuerte! ¡Golpea rápido! ¡Golpea a menudo!» se convirtió en el lema de la Armada de EE. UU. en el teatro del Pacífico."
 
 msgid "IDS_PCQC010_HALSEY_NAME"
 msgstr "«¡Golpea fuerte! ¡Golpea rápido! ¡Golpea a menudo!»"
@@ -72756,7 +72756,7 @@ msgid "IDS_PCQC010_HALSEY_NAME_QUOTES"
 msgstr "«¡Golpea fuerte! ¡Golpea rápido! ¡Golpea a menudo!»"
 
 msgid "IDS_PCQC014_EPOCHSOFSHIPS_DESC"
-msgstr "<p>Los barcos de vela, que aparecieron por primera vez antes de nuestra era, han fascinado e inspirado a la humanidad durante siglos por su potencia y su rica ornamentación. Sin embargo, con la llegada del siglo XIX y la creciente aceleración de la revolución industrial, los cascos de madera comenzaron a ser reemplazados gradualmente por otros de metal, y las velas fueron sustituidas por las máquinas de vapor.</p><p class=\"p_spacing\"> </p><p>A partir de entonces, y hasta los albores de la era espacial, la construcción naval concentraría la mayor parte de los avances del progreso científico y técnico. Y dado que el siglo XX que sobrevino fue una era de guerras mundiales sin precedentes, los buques de guerra se convirtieron inevitablemente en la vanguardia de la construcción naval, impresionando por su simetría, su complejidad y su mortífero poder.</p>"
+msgstr "<p>Los barcos de vela, que aparecieron por primera vez antes de nuestra era, han fascinado e inspirado a la humanidad durante siglos por su potencia y su rica ornamentación. Sin embargo, con la llegada del siglo XIX y la creciente aceleración de la revolución industrial, los cascos de madera comenzaron a ser reemplazados gradualmente por otros de metal, y las velas fueron sustituidas por las máquinas de vapor.</p><p class=\"p_spacing\"> </p><p>A partir de entonces, y hasta los albores de la era espacial, la construcción naval concentraría la mayor parte de los avances del progreso científico y técnico. Y dado que el siglo XX que sobrevino fue una era de guerras mundiales sin precedentes, los buques de guerra se convirtieron inevitablemente en la vanguardia de la construcción naval, impresionando por su simetría, su complejidad y su mortífero poder.</p>"
 
 msgid "IDS_PCQC014_EPOCHSOFSHIPS_NAME"
 msgstr "Cinco épocas de la armada"
@@ -74411,7 +74411,7 @@ msgid "IDS_PCZC078_YAMAMOTO_AKAGI"
 msgstr "Portaaviones Akagi"
 
 msgid "IDS_PCZC078_YAMAMOTO_AKAGI_DESCRIPTION"
-msgstr "<p>El Akagi fue puesto en grada inicialmente como un crucero de batalla, pero tras la Conferencia de Washington, que impuso estrictos límites a la construcción de nuevos acorazados, se decidió terminarlo como portaaviones. Entró en servicio en 1927. Antes de su modernización en 1935, su desplazamiento era de unas 27 000 t, su velocidad de 31 nudos, su cinturón blindado de 152 mm y su grupo aéreo constaba de 60 aviones. En sus primeros años de servicio, diez cañones de 200 mm constituían su armamento artillero principal.</p><p class=\"p_spacing\"> </p><p>Tras un breve período al mando del crucero ligero Isuzu, Yamamoto Isoroku fue destinado en diciembre de 1928 como comandante del portaaviones Akagi, en aquel momento uno de los buques más grandes de su clase. Partidario de una disciplina estricta, Yamamoto se ganó rápidamente el cariño y el respeto de toda la tripulación.</p>"
+msgstr "<p>El Akagi fue puesto en grada inicialmente como un crucero de batalla, pero tras la Conferencia de Washington, que impuso estrictos límites a la construcción de nuevos acorazados, se decidió terminarlo como portaaviones. Entró en servicio en 1927. Antes de su modernización en 1935, su desplazamiento era de unas 27 000 t, su velocidad de 31 nudos, su cinturón blindado de 152 mm y su grupo aéreo constaba de 60 aviones. En sus primeros años de servicio, diez cañones de 200 mm constituían su armamento artillero principal.</p><p class=\"p_spacing\"> </p><p>Tras un breve período al mando del crucero ligero Isuzu, Yamamoto Isoroku fue destinado en diciembre de 1928 como comandante del portaaviones Akagi, en aquel momento uno de los buques más grandes de su clase. Partidario de una disciplina estricta, Yamamoto se ganó rápidamente el cariño y el respeto de toda la tripulación.</p>"
 
 msgid "IDS_PCZC079_YAMAMOTO_KAGA"
 msgstr "Portaaviones Kaga"
@@ -74435,7 +74435,7 @@ msgid "IDS_PCZC082_YAMAMOTO_MUSASHI"
 msgstr "Acorazado Musashi"
 
 msgid "IDS_PCZC082_YAMAMOTO_MUSASHI_DESCRIPTION"
-msgstr "<p>El gemelo del famoso Yamato fue puesto en grada en 1938 y entró en servicio en el verano de 1942. El desplazamiento del buque superaba las 63 000 t, de las cuales un tercio correspondía al peso del blindaje. La batería principal del acorazado estaba compuesta por los cañones navales más potentes del mundo: nueve piezas de 460 mm. Yamamoto, que posteriormente enarboló su bandera en ambos buques, se opuso durante su servicio en el Ministerio de Marina a la construcción de los costosos gigantes Musashi y Yamato, considerando injustificado tal gasto de recursos.</p><p class=\"p_spacing\"> </p><p>En febrero de 1943, el Musashi llegó a la base principal de la flota japonesa en la isla de Truk. El flamante acorazado había sido equipado especialmente como buque insignia, por lo que Yamamoto trasladó su bandera a él inmediatamente después de su llegada. Pocas semanas después, el almirante emprendió su fatídico viaje a Rabaul. En mayo de 1943, los restos del fallecido Yamamoto fueron transportados a Japón a bordo de su último buque insignia, el acorazado Musashi.</p>"
+msgstr "<p>El gemelo del famoso Yamato fue puesto en grada en 1938 y entró en servicio en el verano de 1942. El desplazamiento del buque superaba las 63 000 t, de las cuales un tercio correspondía al peso del blindaje. La batería principal del acorazado estaba compuesta por los cañones navales más potentes del mundo: nueve piezas de 460 mm. Yamamoto, que posteriormente enarboló su bandera en ambos buques, se opuso durante su servicio en el Ministerio de Marina a la construcción de los costosos gigantes Musashi y Yamato, considerando injustificado tal gasto de recursos.</p><p class=\"p_spacing\"> </p><p>En febrero de 1943, el Musashi llegó a la base principal de la flota japonesa en la isla de Truk. El flamante acorazado había sido equipado especialmente como buque insignia, por lo que Yamamoto trasladó su bandera a él inmediatamente después de su llegada. Pocas semanas después, el almirante emprendió su fatídico viaje a Rabaul. En mayo de 1943, los restos del fallecido Yamamoto fueron transportados a Japón a bordo de su último buque insignia, el acorazado Musashi.</p>"
 
 msgid "IDS_PCZC083_YAMAMOTO_BUILDING"
 msgstr "Edificio de la Academia Naval Imperial en la isla de Etajima"
@@ -74686,7 +74686,7 @@ msgid "IDS_PCZC105_MK_BISMARCK"
 msgstr "El poderoso Bismarck"
 
 msgid "IDS_PCZC105_MK_BISMARCK_DESCRIPTION"
-msgstr "<p>La campaña «A la caza del Bismarck» se desarrolló a lo grande. Más de 300 000 participantes, más de 141 000 colecciones completadas, más de 7 000 000 de contenedores recibidos. Y más de 60 000 acorazados Bismarck de nivel VIII, repartidos entre jugadores de todos los niveles de habilidad.</p><p class=\"p_spacing\"> </p><p>Una gran ventaja de este evento fue que se añadió un elemento narrativo al cliente del juego, en forma de una nota histórica para las misiones de la campaña.</p>"
+msgstr "<p>La campaña «A la caza del Bismarck» se desarrolló a lo grande. Más de 300 000 participantes, más de 141 000 colecciones completadas, más de 7 000 000 de contenedores recibidos. Y más de 60 000 acorazados Bismarck de nivel VIII, repartidos entre jugadores de todos los niveles de habilidad.</p><p class=\"p_spacing\"> </p><p>Una gran ventaja de este evento fue que se añadió un elemento narrativo al cliente del juego, en forma de una nota histórica para las misiones de la campaña.</p>"
 
 msgid "IDS_PCZC106_MK_BOTREVENGE"
 msgstr "La venganza de los bots"
@@ -79338,7 +79338,7 @@ msgid "IDS_PCZC951_SPACE_MUSEUM_1_1"
 msgstr "El primer satélite artificial de la Tierra"
 
 msgid "IDS_PCZC951_SPACE_MUSEUM_1_1_DESCRIPTION"
-msgstr "<p>Inauguró la era espacial en la historia de la humanidad.</p><p class=\"p_spacing\"> </p><p>Lanzado el 4 de octubre de 1957 a las 22 horas 28 minutos, hora de Moscú, desde el cosmódromo de Baikonur y puesto en órbita con los siguientes parámetros:<br/>• altura en el perigeo: 228 km;<br/>• altura en el apogeo: 947 km.</p><p class=\"p_spacing\"> </p><p>Fue puesto en órbita por un cohete portador de dos etapas «Sputnik», creado sobre la base del misil balístico intercontinental R-7. Por primera vez en el mundo se alcanzó la primera velocidad cósmica de vuelo y un objeto artificial fue puesto en una órbita cercana a la Tierra. Desde la órbita cercana a la Tierra, el satélite transmitía señales de radio que fueron registradas por radioaficionados de todo el mundo.</p><p class=\"p_spacing\"> </p><p>Características técnicas:<br/>• masa del satélite: 83,6 kg;<br/>• cuerpo: esfera de 58 cm de diámetro, en la que se instalaron cuatro antenas de 2,4 m y 2,9 m de longitud.</p><p class=\"p_spacing\"> </p><p>Dentro del cuerpo hermético se colocaron:<br/>• un bloque de fuentes de corriente electroquímicas;<br/>• un dispositivo de transmisión de radio;<br/>• un ventilador;<br/>• un termorrelé y un conducto de aire del sistema de termorregulación;<br/>• un dispositivo de conmutación de la automática electrónica de a bordo;<br/>• sensores de temperatura y presión;<br/>• una red de cableado de a bordo.</p><p class=\"p_spacing\"> </p><p>El primer satélite artificial existió durante 92 días, completando 1440 órbitas alrededor de la Tierra. El 4 de enero de 1958 entró en las capas densas de la atmósfera y se quemó.</p><p class=\"p_spacing\"> </p><p>Desarrollado en la Oficina Especial de Diseño OKB-1 bajo la dirección del Diseñador Jefe S. P. Koroliov.</p><p class=\"p_spacing\"> </p><p>S. P. Koroliov y M. K. Tijonrávov fueron los ideólogos del lanzamiento del Primer Satélite Artificial de la Tierra.</p>"
+msgstr "<p>Inauguró la era espacial en la historia de la humanidad.</p><p class=\"p_spacing\"> </p><p>Lanzado el 4 de octubre de 1957 a las 22 horas 28 minutos, hora de Moscú, desde el cosmódromo de Baikonur y puesto en órbita con los siguientes parámetros:<br/>• altura en el perigeo: 228 km;<br/>• altura en el apogeo: 947 km.</p><p class=\"p_spacing\"> </p><p>Fue puesto en órbita por un cohete portador de dos etapas «Sputnik», creado sobre la base del misil balístico intercontinental R-7. Por primera vez en el mundo se alcanzó la primera velocidad cósmica de vuelo y un objeto artificial fue puesto en una órbita cercana a la Tierra. Desde la órbita cercana a la Tierra, el satélite transmitía señales de radio que fueron registradas por radioaficionados de todo el mundo.</p><p class=\"p_spacing\"> </p><p>Características técnicas:<br/>• masa del satélite: 83,6 kg;<br/>• cuerpo: esfera de 58 cm de diámetro, en la que se instalaron cuatro antenas de 2,4 m y 2,9 m de longitud.</p><p class=\"p_spacing\"> </p><p>Dentro del cuerpo hermético se colocaron:<br/>• un bloque de fuentes de corriente electroquímicas;<br/>• un dispositivo de transmisión de radio;<br/>• un ventilador;<br/>• un termorrelé y un conducto de aire del sistema de termorregulación;<br/>• un dispositivo de conmutación de la automática electrónica de a bordo;<br/>• sensores de temperatura y presión;<br/>• una red de cableado de a bordo.</p><p class=\"p_spacing\"> </p><p>El primer satélite artificial existió durante 92 días, completando 1440 órbitas alrededor de la Tierra. El 4 de enero de 1958 entró en las capas densas de la atmósfera y se quemó.</p><p class=\"p_spacing\"> </p><p>Desarrollado en la Oficina Especial de Diseño OKB-1 bajo la dirección del Diseñador Jefe S. P. Koroliov.</p><p class=\"p_spacing\"> </p><p>S. P. Koroliov y M. K. Tijonrávov fueron los ideólogos del lanzamiento del Primer Satélite Artificial de la Tierra.</p>"
 
 msgid "IDS_PCZC952_SPACE_MUSEUM_1_2"
 msgstr "El segundo satélite artificial de la Tierra"
@@ -79350,43 +79350,43 @@ msgid "IDS_PCZC953_SPACE_MUSEUM_1_3"
 msgstr "El tercer satélite artificial de la Tierra"
 
 msgid "IDS_PCZC953_SPACE_MUSEUM_1_3_DESCRIPTION"
-msgstr "<p>El primer laboratorio científico del mundo en el espacio.</p><p class=\"p_spacing\"> </p><p>Fue lanzado el 15 de mayo de 1958 mediante un cohete portador «Sputnik» desde el cosmódromo de Baikonur para estudiar el espacio cercano a la Tierra, la atmósfera terrestre y la radiación solar.</p><p class=\"p_spacing\"> </p><p>El satélite llevaba 12 instrumentos científicos. El equipo medía la presión y la temperatura, las cargas eléctricas, la intensidad de los campos electrostático y magnético, la intensidad de la radiación corpuscular solar, la composición iónica de la atmósfera y su concentración, y registraba los impactos de micrometeoritos. Se descubrió el cinturón de radiación exterior de la Tierra. Por primera vez se utilizaron un sistema activo de termorregulación y paneles solares.</p><p class=\"p_spacing\"> </p><p>Masa del satélite: 1327 kg. Masa del equipo científico: 968 kg. Completó 10 037 órbitas alrededor de la Tierra.</p><p class=\"p_spacing\"> </p><p>Permaneció en órbita hasta el 6 de abril de 1960.</p><p class=\"p_spacing\"> </p><p>Desarrollado en la Oficina Especial de Diseño OKB-1 bajo la dirección del Diseñador Jefe S. P. Koroliov.</p>"
+msgstr "<p>El primer laboratorio científico del mundo en el espacio.</p><p class=\"p_spacing\"> </p><p>Fue lanzado el 15 de mayo de 1958 mediante un cohete portador «Sputnik» desde el cosmódromo de Baikonur para estudiar el espacio cercano a la Tierra, la atmósfera terrestre y la radiación solar.</p><p class=\"p_spacing\"> </p><p>El satélite llevaba 12 instrumentos científicos. El equipo medía la presión y la temperatura, las cargas eléctricas, la intensidad de los campos electrostático y magnético, la intensidad de la radiación corpuscular solar, la composición iónica de la atmósfera y su concentración, y registraba los impactos de micrometeoritos. Se descubrió el cinturón de radiación exterior de la Tierra. Por primera vez se utilizaron un sistema activo de termorregulación y paneles solares.</p><p class=\"p_spacing\"> </p><p>Masa del satélite: 1327 kg. Masa del equipo científico: 968 kg. Completó 10 037 órbitas alrededor de la Tierra.</p><p class=\"p_spacing\"> </p><p>Permaneció en órbita hasta el 6 de abril de 1960.</p><p class=\"p_spacing\"> </p><p>Desarrollado en la Oficina Especial de Diseño OKB-1 bajo la dirección del Diseñador Jefe S. P. Koroliov.</p>"
 
 msgid "IDS_PCZC954_SPACE_MUSEUM_1_4"
 msgstr "Estación automática «Luna-1»"
 
 msgid "IDS_PCZC954_SPACE_MUSEUM_1_4_DESCRIPTION"
-msgstr "<p>Por primera vez en el mundo alcanzó la segunda velocidad cósmica.</p><p class=\"p_spacing\"> </p><p>Fue lanzada el 2 de enero de 1959 desde el cosmódromo de Baikonur mediante un cohete portador «Vostok-L».</p><p class=\"p_spacing\"> </p><p>Equipo científico de la estación:<br/>• magnetómetro para medir los campos magnéticos de la Tierra y la Luna;<br/>• cuatro antenas de varilla del transmisor de radio;<br/>• trampas iónicas y de protones para registrar la radiación corpuscular del Sol;<br/>• detectores para registrar impactos de partículas de meteoritos;<br/>• antenas del transmisor de radio que transmitían información científica a la Tierra.</p><p class=\"p_spacing\"> </p><p>En el interior de la estación, para su entrega a la Luna, se encontraban un banderín esférico de elementos pentagonales de acero y una cápsula llena de líquido que contenía tiras de aluminio. En los banderines y las tiras estaban representados el escudo de armas, la inscripción «URSS» y la fecha de lanzamiento.</p><p class=\"p_spacing\"> </p><p>El 4 de enero de 1959, la estación pasó a una distancia de 5000–6000 km de la Luna, pero debido a un error en el cronograma de vuelo, no alcanzó la superficie lunar.</p><p class=\"p_spacing\"> </p><p>Tras pasar cerca de la Luna y salir de la esfera de acción de la gravedad terrestre, la «Luna-1» se convirtió en el primer satélite artificial del Sol con un período orbital de 450 días alrededor de la estrella.</p><p class=\"p_spacing\"> </p><p>Desarrollada en la Oficina Especial de Diseño OKB-1 bajo la dirección del Diseñador Jefe S. P. Koroliov.</p>"
+msgstr "<p>Por primera vez en el mundo alcanzó la segunda velocidad cósmica.</p><p class=\"p_spacing\"> </p><p>Fue lanzada el 2 de enero de 1959 desde el cosmódromo de Baikonur mediante un cohete portador «Vostok-L».</p><p class=\"p_spacing\"> </p><p>Equipo científico de la estación:<br/>• magnetómetro para medir los campos magnéticos de la Tierra y la Luna;<br/>• cuatro antenas de varilla del transmisor de radio;<br/>• trampas iónicas y de protones para registrar la radiación corpuscular del Sol;<br/>• detectores para registrar impactos de partículas de meteoritos;<br/>• antenas del transmisor de radio que transmitían información científica a la Tierra.</p><p class=\"p_spacing\"> </p><p>En el interior de la estación, para su entrega a la Luna, se encontraban un banderín esférico de elementos pentagonales de acero y una cápsula llena de líquido que contenía tiras de aluminio. En los banderines y las tiras estaban representados el escudo de armas, la inscripción «URSS» y la fecha de lanzamiento.</p><p class=\"p_spacing\"> </p><p>El 4 de enero de 1959, la estación pasó a una distancia de 5000–6000 km de la Luna, pero debido a un error en el cronograma de vuelo, no alcanzó la superficie lunar.</p><p class=\"p_spacing\"> </p><p>Tras pasar cerca de la Luna y salir de la esfera de acción de la gravedad terrestre, la «Luna-1» se convirtió en el primer satélite artificial del Sol con un período orbital de 450 días alrededor de la estrella.</p><p class=\"p_spacing\"> </p><p>Desarrollada en la Oficina Especial de Diseño OKB-1 bajo la dirección del Diseñador Jefe S. P. Koroliov.</p>"
 
 msgid "IDS_PCZC955_SPACE_MUSEUM_1_5"
 msgstr "Estación automática «Luna-3»"
 
 msgid "IDS_PCZC955_SPACE_MUSEUM_1_5_DESCRIPTION"
-msgstr "<p>Por primera vez en la historia sobrevoló la Luna y transmitió a la Tierra imágenes fototelevisivas del lado oculto de la Luna, invisible desde la Tierra, el 7 de octubre de 1959.</p><p class=\"p_spacing\"> </p><p>Se convirtió en la primera estación espacial del mundo en realizar prácticamente una maniobra de asistencia gravitatoria.</p><p class=\"p_spacing\"> </p><p>El 4 de octubre de 1959, desde el cosmódromo de Baikonur, mediante un cohete portador «Vostok-L», despegó la estación automática «Luna-3». La estación albergaba sistemas: de radiocomunicaciones, de telemetría, de orientación fototelemétrica (respecto al Sol y la Luna), de alimentación eléctrica (con paneles solares), de termorregulación y un conjunto de equipos científicos, incluido un laboratorio fotográfico.</p><p class=\"p_spacing\"> </p><p>El sistema de orientación del aparato «Chaika» fue desarrollado bajo la dirección del académico B. V. Rauschenbach, quien por primera vez resolvió el problema del control de naves en el espacio.</p><p class=\"p_spacing\"> </p><p>El 7 de octubre, la nave espacial fotografió el lado oculto de la Luna desde una distancia de unos 65 000 km (la distancia a la Tierra era de unos 470 000 km). Durante los siguientes 10 días, «Luna-3» transmitió una serie de imágenes a la Tierra. Se logró fotografiar casi la mitad de la superficie lunar, cubriendo el 30% del lado visible y el 70% del lado nunca antes visto desde la Tierra. ¡Estas imágenes fueron reconocidas como «las fotografías del siglo»! Basándose en ellas, en 1960 y 1967 se publicaron dos volúmenes del «Atlas del lado oculto de la Luna» y un globo lunar. La estación realizó 11 órbitas alrededor de la Tierra y el 20 de abril de 1960 dejó de existir al entrar en las capas densas de la atmósfera.</p><p class=\"p_spacing\"> </p><p>Desarrollada en la Oficina Especial de Diseño OKB-1 bajo la dirección del Diseñador Jefe S. P. Koroliov.</p>"
+msgstr "<p>Por primera vez en la historia sobrevoló la Luna y transmitió a la Tierra imágenes fototelevisivas del lado oculto de la Luna, invisible desde la Tierra, el 7 de octubre de 1959.</p><p class=\"p_spacing\"> </p><p>Se convirtió en la primera estación espacial del mundo en realizar prácticamente una maniobra de asistencia gravitatoria.</p><p class=\"p_spacing\"> </p><p>El 4 de octubre de 1959, desde el cosmódromo de Baikonur, mediante un cohete portador «Vostok-L», despegó la estación automática «Luna-3». La estación albergaba sistemas: de radiocomunicaciones, de telemetría, de orientación fototelemétrica (respecto al Sol y la Luna), de alimentación eléctrica (con paneles solares), de termorregulación y un conjunto de equipos científicos, incluido un laboratorio fotográfico.</p><p class=\"p_spacing\"> </p><p>El sistema de orientación del aparato «Chaika» fue desarrollado bajo la dirección del académico B. V. Rauschenbach, quien por primera vez resolvió el problema del control de naves en el espacio.</p><p class=\"p_spacing\"> </p><p>El 7 de octubre, la nave espacial fotografió el lado oculto de la Luna desde una distancia de unos 65 000 km (la distancia a la Tierra era de unos 470 000 km). Durante los siguientes 10 días, «Luna-3» transmitió una serie de imágenes a la Tierra. Se logró fotografiar casi la mitad de la superficie lunar, cubriendo el 30% del lado visible y el 70% del lado nunca antes visto desde la Tierra. ¡Estas imágenes fueron reconocidas como «las fotografías del siglo»! Basándose en ellas, en 1960 y 1967 se publicaron dos volúmenes del «Atlas del lado oculto de la Luna» y un globo lunar. La estación realizó 11 órbitas alrededor de la Tierra y el 20 de abril de 1960 dejó de existir al entrar en las capas densas de la atmósfera.</p><p class=\"p_spacing\"> </p><p>Desarrollada en la Oficina Especial de Diseño OKB-1 bajo la dirección del Diseñador Jefe S. P. Koroliov.</p>"
 
 msgid "IDS_PCZC956_SPACE_MUSEUM_2_1"
 msgstr "Estación interplanetaria automática «Venera-1»"
 
 msgid "IDS_PCZC956_SPACE_MUSEUM_2_1_DESCRIPTION"
-msgstr "<p>La primera nave espacial del mundo lanzada hacia Venus.</p><p class=\"p_spacing\"> </p><p>La estación fue lanzada el 12 de febrero de 1961 desde el cosmódromo de Baikonur mediante un cohete portador «Mólniya».</p><p class=\"p_spacing\"> </p><p>En la estación se instalaron instrumentos científicos:<br/>• magnetómetro;<br/>• dos trampas iónicas para medir los parámetros del viento solar;<br/>• detector de micrometeoritos;<br/>• contador Geiger y detector de centelleo para medir la radiación cósmica.</p><p class=\"p_spacing\"> </p><p>En la parte inferior de la nave espacial se instaló el sistema de propulsión KDU-414, diseñado para correcciones de la trayectoria de vuelo. Masa de la estación: 643,5 kg. Tras 7 días de vuelo, a una distancia de 2 millones de km de la Tierra, se perdió el contacto con la estación. Según los cálculos de los científicos, pasó entre el 19 y el 20 de mayo de 1961 a una distancia de aproximadamente 100 000 km de la superficie de Venus y entró en la órbita de un satélite artificial del Sol.</p><p class=\"p_spacing\"> </p><p>Desarrollada en la Oficina Especial de Diseño OKB-1 bajo la dirección del Diseñador Jefe S. P. Koroliov.</p>"
+msgstr "<p>La primera nave espacial del mundo lanzada hacia Venus.</p><p class=\"p_spacing\"> </p><p>La estación fue lanzada el 12 de febrero de 1961 desde el cosmódromo de Baikonur mediante un cohete portador «Mólniya».</p><p class=\"p_spacing\"> </p><p>En la estación se instalaron instrumentos científicos:<br/>• magnetómetro;<br/>• dos trampas iónicas para medir los parámetros del viento solar;<br/>• detector de micrometeoritos;<br/>• contador Geiger y detector de centelleo para medir la radiación cósmica.</p><p class=\"p_spacing\"> </p><p>En la parte inferior de la nave espacial se instaló el sistema de propulsión KDU-414, diseñado para correcciones de la trayectoria de vuelo. Masa de la estación: 643,5 kg. Tras 7 días de vuelo, a una distancia de 2 millones de km de la Tierra, se perdió el contacto con la estación. Según los cálculos de los científicos, pasó entre el 19 y el 20 de mayo de 1961 a una distancia de aproximadamente 100 000 km de la superficie de Venus y entró en la órbita de un satélite artificial del Sol.</p><p class=\"p_spacing\"> </p><p>Desarrollada en la Oficina Especial de Diseño OKB-1 bajo la dirección del Diseñador Jefe S. P. Koroliov.</p>"
 
 msgid "IDS_PCZC957_SPACE_MUSEUM_2_2"
 msgstr "Estación interplanetaria automática «Mars-1»"
 
 msgid "IDS_PCZC957_SPACE_MUSEUM_2_2_DESCRIPTION"
-msgstr "<p>La primera nave espacial del mundo dirigida hacia Marte. Por primera vez en la historia de la cosmonáutica se trazó una ruta interplanetaria Tierra-Marte.</p><p class=\"p_spacing\"> </p><p>Fue lanzada el 1 de noviembre de 1962 desde el cosmódromo de Baikonur mediante un cohete portador «Mólniya».</p><p class=\"p_spacing\"> </p><p>La estación constaba de dos compartimentos herméticos: orbital y planetario. En el compartimento orbital se ubicaba el equipo que garantizaba el funcionamiento de la estación durante su vuelo a Marte, y en el planetario, el sistema fototelevisivo y los instrumentos científicos que debían funcionar cerca del planeta. En el compartimento orbital se instalaron: un sistema de propulsión de corrección, paneles solares, un sistema de termorregulación y antenas de radio. El cálculo del movimiento de la estación según los datos de las mediciones de trayectoria mostró que pasaría a una distancia de 193 000 km de Marte, lo que indicaba una alta precisión en la colocación de la estación en la trayectoria prevista. Se realizaron 61 sesiones de radiocomunicación con la estación, obteniendo una gran cantidad de información telemétrica. Se transmitieron más de 3000 comandos a bordo.</p><p class=\"p_spacing\"> </p><p>Como resultado del vuelo del «Mars-1» se obtuvieron datos sobre las propiedades físicas del espacio entre las órbitas de la Tierra y Marte, se registraron flujos de viento solar y partículas meteóricas (el aparato atravesó dos corrientes de meteoritos), y se determinó la intensidad del campo magnético en el espacio interplanetario.</p><p class=\"p_spacing\"> </p><p>A una distancia de 106 millones de km de la Tierra, el 21 de marzo de 1963 tuvo lugar la última sesión de comunicación con el aparato. Posteriormente se perdió la comunicación, pero en aquel momento era un récord de distancia de comunicación espacial.</p>"
+msgstr "<p>La primera nave espacial del mundo dirigida hacia Marte. Por primera vez en la historia de la cosmonáutica se trazó una ruta interplanetaria Tierra-Marte.</p><p class=\"p_spacing\"> </p><p>Fue lanzada el 1 de noviembre de 1962 desde el cosmódromo de Baikonur mediante un cohete portador «Mólniya».</p><p class=\"p_spacing\"> </p><p>La estación constaba de dos compartimentos herméticos: orbital y planetario. En el compartimento orbital se ubicaba el equipo que garantizaba el funcionamiento de la estación durante su vuelo a Marte, y en el planetario, el sistema fototelevisivo y los instrumentos científicos que debían funcionar cerca del planeta. En el compartimento orbital se instalaron: un sistema de propulsión de corrección, paneles solares, un sistema de termorregulación y antenas de radio. El cálculo del movimiento de la estación según los datos de las mediciones de trayectoria mostró que pasaría a una distancia de 193 000 km de Marte, lo que indicaba una alta precisión en la colocación de la estación en la trayectoria prevista. Se realizaron 61 sesiones de radiocomunicación con la estación, obteniendo una gran cantidad de información telemétrica. Se transmitieron más de 3000 comandos a bordo.</p><p class=\"p_spacing\"> </p><p>Como resultado del vuelo del «Mars-1» se obtuvieron datos sobre las propiedades físicas del espacio entre las órbitas de la Tierra y Marte, se registraron flujos de viento solar y partículas meteóricas (el aparato atravesó dos corrientes de meteoritos), y se determinó la intensidad del campo magnético en el espacio interplanetario.</p><p class=\"p_spacing\"> </p><p>A una distancia de 106 millones de km de la Tierra, el 21 de marzo de 1963 tuvo lugar la última sesión de comunicación con el aparato. Posteriormente se perdió la comunicación, pero en aquel momento era un récord de distancia de comunicación espacial.</p>"
 
 msgid "IDS_PCZC958_SPACE_MUSEUM_2_3"
 msgstr "Estación automática «Luna-9»"
 
 msgid "IDS_PCZC958_SPACE_MUSEUM_2_3_DESCRIPTION"
-msgstr "<p>Por primera vez en el mundo, el módulo de descenso de la estación realizó un alunizaje suave y transmitió a la Tierra las primeras fotografías e imágenes panorámicas de televisión de la superficie lunar.</p><p class=\"p_spacing\"> </p><p>Fue lanzada el 31 de enero de 1966 desde el cosmódromo de Baikonur mediante un cohete portador «Mólniya».</p><p class=\"p_spacing\"> </p><p>Estructuralmente, la «Luna-9» constaba de un compartimento de instrumentos y agregados con un sistema de propulsión de frenado y un módulo de descenso.</p><p class=\"p_spacing\"> </p><p>El 3 de febrero de 1966, la estación realizó el frenado y, por orden desde la Tierra, se separó de ella un contenedor con el módulo de descenso, que realizó un alunizaje suave en la Luna.</p><p class=\"p_spacing\"> </p><p>Características técnicas de la estación:<br/>• masa del módulo de descenso: 100 kg.<br/>• longitud de la estación: 2,7 m;<br/>• masa de la estación: 1583 kg.</p><p class=\"p_spacing\"> </p><p>Desarrollada en la Planta de Maquinaria S. A. Lavochkin bajo la dirección del diseñador jefe G. N. Babakin.</p>"
+msgstr "<p>Por primera vez en el mundo, el módulo de descenso de la estación realizó un alunizaje suave y transmitió a la Tierra las primeras fotografías e imágenes panorámicas de televisión de la superficie lunar.</p><p class=\"p_spacing\"> </p><p>Fue lanzada el 31 de enero de 1966 desde el cosmódromo de Baikonur mediante un cohete portador «Mólniya».</p><p class=\"p_spacing\"> </p><p>Estructuralmente, la «Luna-9» constaba de un compartimento de instrumentos y agregados con un sistema de propulsión de frenado y un módulo de descenso.</p><p class=\"p_spacing\"> </p><p>El 3 de febrero de 1966, la estación realizó el frenado y, por orden desde la Tierra, se separó de ella un contenedor con el módulo de descenso, que realizó un alunizaje suave en la Luna.</p><p class=\"p_spacing\"> </p><p>Características técnicas de la estación:<br/>• masa del módulo de descenso: 100 kg.<br/>• longitud de la estación: 2,7 m;<br/>• masa de la estación: 1583 kg.</p><p class=\"p_spacing\"> </p><p>Desarrollada en la Planta de Maquinaria S. A. Lavochkin bajo la dirección del diseñador jefe G. N. Babakin.</p>"
 
 msgid "IDS_PCZC959_SPACE_MUSEUM_2_4"
 msgstr "Estación orbital «Mir»"
 
 msgid "IDS_PCZC959_SPACE_MUSEUM_2_4_DESCRIPTION"
-msgstr "<p>Estación de tercera generación, un destacado logro científico-técnico de finales del siglo XX. Por primera vez en la práctica mundial se implementó el principio modular de construcción de estructuras espaciales en órbita.</p><p class=\"p_spacing\"> </p><p>El primer elemento de la estación orbital «Mir» —el módulo base— fue puesto en órbita el 20 de febrero de 1986. Posteriormente, al módulo base se acoplaron sucesivamente los módulos «Kvant» (1987), «Kvant-2» (1989), «Kristall» (1990), «Spektr» (1995) y el compartimento de acoplamiento (1995).</p><p class=\"p_spacing\"> </p><p>La estación alcanzó su configuración completa de diseño en 1996 con el último módulo «Priroda». La construcción modular permitió ampliar el programa de investigaciones científicas, así como aumentar significativamente el volumen habitable de la estación.</p><p class=\"p_spacing\"> </p><p>Durante los 15 años de operación de la estación «Mir»:<br/>• se realizaron 78 paseos espaciales con una duración total de 359 horas;<br/>• trabajaron en la estación 104 personas de 12 países;<br/>• se utilizaron: 31 naves tripuladas «Soyuz», 64 naves de carga «Progreso» y 9 naves reutilizables estadounidenses «Space Shuttle»;<br/>• se llevaron a cabo más de 23 000 experimentos e investigaciones científicas;<br/>• se establecieron tres récords mundiales de duración de estancia continua y cinco de tiempo total de permanencia humana en condiciones de vuelo espacial;<br/>• por su duración de vuelo sin precedentes, la estación orbital «Mir» se convirtió en la principal poseedora de récords espaciales del siglo XX.</p><p class=\"p_spacing\"> </p><p>La primera tripulación de la nave «Soyuz T-15» (L. D. Kizim y V. A. Soloviov) llegó a la estación en 1986; la última, la tripulación del «Soyuz TM-30» (S. V. Zaliotin y A. Yu. Kaleri), en 2000.</p><p class=\"p_spacing\"> </p><p>El 23 de febrero de 2001, la estación orbital «Mir» fue retirada de órbita y dejó de existir. Los restos no quemados de la estación cayeron en el sur del océano Pacífico.</p><p class=\"p_spacing\"> </p><p>Desarrollador principal: Asociación de Producción Científica «Energía».</p><p class=\"p_spacing\"> </p><p>Características técnicas:<br/>• masa total en configuración completa: más de 137 t;<br/>• masa del equipo científico: 11,5 t.</p>"
+msgstr "<p>Estación de tercera generación, un destacado logro científico-técnico de finales del siglo XX. Por primera vez en la práctica mundial se implementó el principio modular de construcción de estructuras espaciales en órbita.</p><p class=\"p_spacing\"> </p><p>El primer elemento de la estación orbital «Mir» —el módulo base— fue puesto en órbita el 20 de febrero de 1986. Posteriormente, al módulo base se acoplaron sucesivamente los módulos «Kvant» (1987), «Kvant-2» (1989), «Kristall» (1990), «Spektr» (1995) y el compartimento de acoplamiento (1995).</p><p class=\"p_spacing\"> </p><p>La estación alcanzó su configuración completa de diseño en 1996 con el último módulo «Priroda». La construcción modular permitió ampliar el programa de investigaciones científicas, así como aumentar significativamente el volumen habitable de la estación.</p><p class=\"p_spacing\"> </p><p>Durante los 15 años de operación de la estación «Mir»:<br/>• se realizaron 78 paseos espaciales con una duración total de 359 horas;<br/>• trabajaron en la estación 104 personas de 12 países;<br/>• se utilizaron: 31 naves tripuladas «Soyuz», 64 naves de carga «Progreso» y 9 naves reutilizables estadounidenses «Space Shuttle»;<br/>• se llevaron a cabo más de 23 000 experimentos e investigaciones científicas;<br/>• se establecieron tres récords mundiales de duración de estancia continua y cinco de tiempo total de permanencia humana en condiciones de vuelo espacial;<br/>• por su duración de vuelo sin precedentes, la estación orbital «Mir» se convirtió en la principal poseedora de récords espaciales del siglo XX.</p><p class=\"p_spacing\"> </p><p>La primera tripulación de la nave «Soyuz T-15» (L. D. Kizim y V. A. Soloviov) llegó a la estación en 1986; la última, la tripulación del «Soyuz TM-30» (S. V. Zaliotin y A. Yu. Kaleri), en 2000.</p><p class=\"p_spacing\"> </p><p>El 23 de febrero de 2001, la estación orbital «Mir» fue retirada de órbita y dejó de existir. Los restos no quemados de la estación cayeron en el sur del océano Pacífico.</p><p class=\"p_spacing\"> </p><p>Desarrollador principal: Asociación de Producción Científica «Energía».</p><p class=\"p_spacing\"> </p><p>Características técnicas:<br/>• masa total en configuración completa: más de 137 t;<br/>• masa del equipo científico: 11,5 t.</p>"
 
 msgid "IDS_PCZC960_SPACE_MUSEUM_2_5"
 msgstr "Estación orbital de larga duración «Salyut-6»"
@@ -79480,19 +79480,19 @@ msgid "IDS_PCZC974_SPACE_MUSEUM_5_4"
 msgstr "Cámara de esclusa de la nave espacial «Vosjod-2»"
 
 msgid "IDS_PCZC974_SPACE_MUSEUM_5_4_DESCRIPTION"
-msgstr "<p>Está diseñada para garantizar la estanqueidad de la nave espacial y permitir la salida del cosmonauta al espacio exterior.</p><p class=\"p_spacing\"> </p><p>El 18 de marzo de 1965, A. A. Leonov realizó, por primera vez en la historia de la cosmonáutica mundial, una salida al espacio exterior desde la nave a través de una escotilla estanca.</p><p class=\"p_spacing\"> </p><p>La escotilla estanca, de forma cilíndrica y construcción semiblanda, contaba con dos portillos: uno para la comunicación con el módulo de descenso y otro para la salida al espacio exterior. Estaba equipada con un sistema de esclusa. La esclusa se fijaba al exterior de la nave en estado plegado mediante un aro estructural. Tras la puesta en órbita de la nave, la escotilla estanca se inflaba y se ponía en estado operativo por orden desde un panel de control montado frente al asiento del comandante de la nave, P. I. Beliaev. Desde este panel se controlaban todas las operaciones de esclusa.</p><p class=\"p_spacing\"> </p><p>Características técnicas:<br/>• masa de la esclusa: 250 kg;<br/>• diámetro en estado plegado: 70 cm;<br/>• altura en estado plegado: 77 cm;<br/>• altura en estado desplegado: 2,5 m;<br/>• diámetro interior: hasta 1 m;<br/>• diámetro exterior: hasta 1,2 m;<br/>• diámetro de los portillos: 70 cm.</p><p class=\"p_spacing\"> </p><p>Desarrollada en 1964-1965 en la planta «Zvezda» bajo la dirección del Ingeniero Jefe G. I. Severin.</p>"
+msgstr "<p>Está diseñada para garantizar la estanqueidad de la nave espacial y permitir la salida del cosmonauta al espacio exterior.</p><p class=\"p_spacing\"> </p><p>El 18 de marzo de 1965, A. A. Leonov realizó, por primera vez en la historia de la cosmonáutica mundial, una salida al espacio exterior desde la nave a través de una escotilla estanca.</p><p class=\"p_spacing\"> </p><p>La escotilla estanca, de forma cilíndrica y construcción semiblanda, contaba con dos portillos: uno para la comunicación con el módulo de descenso y otro para la salida al espacio exterior. Estaba equipada con un sistema de esclusa. La esclusa se fijaba al exterior de la nave en estado plegado mediante un aro estructural. Tras la puesta en órbita de la nave, la escotilla estanca se inflaba y se ponía en estado operativo por orden desde un panel de control montado frente al asiento del comandante de la nave, P. I. Beliaev. Desde este panel se controlaban todas las operaciones de esclusa.</p><p class=\"p_spacing\"> </p><p>Características técnicas:<br/>• masa de la esclusa: 250 kg;<br/>• diámetro en estado plegado: 70 cm;<br/>• altura en estado plegado: 77 cm;<br/>• altura en estado desplegado: 2,5 m;<br/>• diámetro interior: hasta 1 m;<br/>• diámetro exterior: hasta 1,2 m;<br/>• diámetro de los portillos: 70 cm.</p><p class=\"p_spacing\"> </p><p>Desarrollada en 1964-1965 en la planta «Zvezda» bajo la dirección del Ingeniero Jefe G. I. Severin.</p>"
 
 msgid "IDS_PCZC975_SPACE_MUSEUM_5_5"
 msgstr "«Lunojod-1»"
 
 msgid "IDS_PCZC975_SPACE_MUSEUM_5_5_DESCRIPTION"
-msgstr "<p>El primer vehículo autopropulsado automático del mundo en la superficie de otro cuerpo celeste.</p><p class=\"p_spacing\"> </p><p>Características técnicas:<br/>• masa: 756 kg;<br/>• longitud con el panel solar abierto: 4,42 m;<br/>• anchura: 2,15 m;<br/>• altura: 1,92 m;<br/>• diámetro de las ruedas: 0,51 m;<br/>• ancho de vía: 1,6 m.</p><p class=\"p_spacing\"> </p><p>La estación automática «Luna-17» con el vehículo autopropulsado «Lunojod-1» fue lanzada el 10 de noviembre de 1970 mediante un cohete portador «Protón». El 17 de noviembre de 1970, el «Lunojod-1» fue llevado a la Luna, a la región del Mar de las Lluvias.</p><p class=\"p_spacing\"> </p><p>El exitoso funcionamiento del Lunojod duró 318 días. En 116 sesiones de movimiento, el «Lunojod-1» recorrió una distancia de 10 540 m, lo que permitió estudiar detalladamente la superficie lunar en un área de 80 000 km². La velocidad máxima fue de 2 km/h.</p><p class=\"p_spacing\"> </p><p>Durante este tiempo, se transmitieron a la Tierra 210 panoramas fototelemétricos y alrededor de 20 000 imágenes de televisión de baja resolución. Durante la filmación se obtuvieron imágenes estereoscópicas de las características del relieve más interesantes, lo que permitió un estudio detallado de su estructura.</p><p class=\"p_spacing\"> </p><p>Con el «Lunojod-1» se realizaron 171 sesiones de comunicación, durante las cuales se transmitieron 24 829 comandos.</p><p class=\"p_spacing\"> </p><p>Mediante un reflector de rayos láser fabricado en Francia, de acuerdo con el programa conjunto soviético-francés de investigación espacial, se llevó a cabo la localización láser de la Luna. La distancia entre el instrumento en la Tierra y el «Lunojod» se midió con una precisión de varios metros.</p><p class=\"p_spacing\"> </p><p>La última sesión de comunicación con el «Lunojod-1» tuvo lugar el 14 de septiembre de 1971.</p><p class=\"p_spacing\"> </p><p>El «Lunojod-1» fue desarrollado en la NPO im. S. A. Lavochkin bajo la dirección del Ingeniero Jefe G. N. Babakin.</p><p class=\"p_spacing\"> </p><p>El chasis autopropulsado fue desarrollado en el Instituto de Investigación Científica de Ingeniería de Transporte de toda la Unión (VNII Transmash) bajo la dirección del Ingeniero Jefe A. L. Kemurdzhian.</p>"
+msgstr "<p>El primer vehículo autopropulsado automático del mundo en la superficie de otro cuerpo celeste.</p><p class=\"p_spacing\"> </p><p>Características técnicas:<br/>• masa: 756 kg;<br/>• longitud con el panel solar abierto: 4,42 m;<br/>• anchura: 2,15 m;<br/>• altura: 1,92 m;<br/>• diámetro de las ruedas: 0,51 m;<br/>• ancho de vía: 1,6 m.</p><p class=\"p_spacing\"> </p><p>La estación automática «Luna-17» con el vehículo autopropulsado «Lunojod-1» fue lanzada el 10 de noviembre de 1970 mediante un cohete portador «Protón». El 17 de noviembre de 1970, el «Lunojod-1» fue llevado a la Luna, a la región del Mar de las Lluvias.</p><p class=\"p_spacing\"> </p><p>El exitoso funcionamiento del Lunojod duró 318 días. En 116 sesiones de movimiento, el «Lunojod-1» recorrió una distancia de 10 540 m, lo que permitió estudiar detalladamente la superficie lunar en un área de 80 000 km². La velocidad máxima fue de 2 km/h.</p><p class=\"p_spacing\"> </p><p>Durante este tiempo, se transmitieron a la Tierra 210 panoramas fototelemétricos y alrededor de 20 000 imágenes de televisión de baja resolución. Durante la filmación se obtuvieron imágenes estereoscópicas de las características del relieve más interesantes, lo que permitió un estudio detallado de su estructura.</p><p class=\"p_spacing\"> </p><p>Con el «Lunojod-1» se realizaron 171 sesiones de comunicación, durante las cuales se transmitieron 24 829 comandos.</p><p class=\"p_spacing\"> </p><p>Mediante un reflector de rayos láser fabricado en Francia, de acuerdo con el programa conjunto soviético-francés de investigación espacial, se llevó a cabo la localización láser de la Luna. La distancia entre el instrumento en la Tierra y el «Lunojod» se midió con una precisión de varios metros.</p><p class=\"p_spacing\"> </p><p>La última sesión de comunicación con el «Lunojod-1» tuvo lugar el 14 de septiembre de 1971.</p><p class=\"p_spacing\"> </p><p>El «Lunojod-1» fue desarrollado en la NPO im. S. A. Lavochkin bajo la dirección del Ingeniero Jefe G. N. Babakin.</p><p class=\"p_spacing\"> </p><p>El chasis autopropulsado fue desarrollado en el Instituto de Investigación Científica de Ingeniería de Transporte de toda la Unión (VNII Transmash) bajo la dirección del Ingeniero Jefe A. L. Kemurdzhian.</p>"
 
 msgid "IDS_PCZC976_SPACE_MUSEUM_5_6"
 msgstr "Estación automática «Luna-16»"
 
 msgid "IDS_PCZC976_SPACE_MUSEUM_5_6_DESCRIPTION"
-msgstr "<p>En septiembre de 1970 realizó un viaje Tierra-Luna-Tierra y, por primera vez en el mundo, entregó de forma automática 105 gramos de suelo lunar a la Tierra.</p><p class=\"p_spacing\"> </p><p>Características técnicas:<br/>• masa: 5727 kg;<br/>• masa en el alunizaje: 1880 kg;<br/>• masa del módulo de retorno: 34 kg.</p><p class=\"p_spacing\"> </p><p>La estación fue lanzada el 12 de septiembre de 1970 mediante un cohete portador «Protón-K». Tras 8 días de vuelo, el 20 de septiembre, la estación automática «Luna-16» realizó un alunizaje suave en la superficie de la Luna, en la región del Mar de la Abundancia.</p><p class=\"p_spacing\"> </p><p>El complejo automático constaba de dos partes principales: una etapa de aterrizaje unificada y un compartimento de instrumentos con el módulo de retorno, que realizó el vuelo por la ruta Luna-Tierra.</p><p class=\"p_spacing\"> </p><p>En la etapa de aterrizaje se instaló un dispositivo de toma de muestras de suelo, fijado en un brazo capaz de moverse en los planos vertical y horizontal. Para seleccionar el lugar de perforación se instalaron dos telefotómetros. El dispositivo de toma de muestras aseguró la perforación y el traslado del suelo seleccionado al contenedor del módulo de retorno.</p><p class=\"p_spacing\"> </p><p>El estudio de la cápsula con el suelo mostró que el taladro estaba lleno de suelo lunar suelto, regolito, que es un polvo de grano fino de color gris oscuro, que se moldea y se aglutina fácilmente en grumos sueltos. El suelo lunar se asemeja a arena húmeda o a la estructura grumosa de los suelos terrestres; por su composición química, es roca triturada de tipo basáltico.</p><p class=\"p_spacing\"> </p><p>El despegue del módulo de retorno desde la Luna el 21 de septiembre de 1970 se realizó por orden desde la Tierra. El 24 de septiembre, el módulo de retorno se separó del compartimento de instrumentos del cohete y realizó un aterrizaje suave en la Tierra, a 80 km al sureste de la ciudad de Zhezkazgán.</p><p class=\"p_spacing\"> </p><p>La nave espacial fue desarrollada en la NPO im. S. A. Lavochkin bajo la dirección del Ingeniero Jefe G. N. Babakin.</p>"
+msgstr "<p>En septiembre de 1970 realizó un viaje Tierra-Luna-Tierra y, por primera vez en el mundo, entregó de forma automática 105 gramos de suelo lunar a la Tierra.</p><p class=\"p_spacing\"> </p><p>Características técnicas:<br/>• masa: 5727 kg;<br/>• masa en el alunizaje: 1880 kg;<br/>• masa del módulo de retorno: 34 kg.</p><p class=\"p_spacing\"> </p><p>La estación fue lanzada el 12 de septiembre de 1970 mediante un cohete portador «Protón-K». Tras 8 días de vuelo, el 20 de septiembre, la estación automática «Luna-16» realizó un alunizaje suave en la superficie de la Luna, en la región del Mar de la Abundancia.</p><p class=\"p_spacing\"> </p><p>El complejo automático constaba de dos partes principales: una etapa de aterrizaje unificada y un compartimento de instrumentos con el módulo de retorno, que realizó el vuelo por la ruta Luna-Tierra.</p><p class=\"p_spacing\"> </p><p>En la etapa de aterrizaje se instaló un dispositivo de toma de muestras de suelo, fijado en un brazo capaz de moverse en los planos vertical y horizontal. Para seleccionar el lugar de perforación se instalaron dos telefotómetros. El dispositivo de toma de muestras aseguró la perforación y el traslado del suelo seleccionado al contenedor del módulo de retorno.</p><p class=\"p_spacing\"> </p><p>El estudio de la cápsula con el suelo mostró que el taladro estaba lleno de suelo lunar suelto, regolito, que es un polvo de grano fino de color gris oscuro, que se moldea y se aglutina fácilmente en grumos sueltos. El suelo lunar se asemeja a arena húmeda o a la estructura grumosa de los suelos terrestres; por su composición química, es roca triturada de tipo basáltico.</p><p class=\"p_spacing\"> </p><p>El despegue del módulo de retorno desde la Luna el 21 de septiembre de 1970 se realizó por orden desde la Tierra. El 24 de septiembre, el módulo de retorno se separó del compartimento de instrumentos del cohete y realizó un aterrizaje suave en la Tierra, a 80 km al sureste de la ciudad de Zhezkazgán.</p><p class=\"p_spacing\"> </p><p>La nave espacial fue desarrollada en la NPO im. S. A. Lavochkin bajo la dirección del Ingeniero Jefe G. N. Babakin.</p>"
 
 msgid "IDS_PCZC977_BD25_PUZZLE_1"
 msgstr "Pieza de puzle"
@@ -81577,7 +81577,7 @@ msgid "IDS_PFSD102"
 msgstr "En. Gabolde"
 
 msgid "IDS_PFSD102_DESCR"
-msgstr "El Enseigne Gabolde, el tercer barco de clase Enseigne Roux, tenía una unidad de propulsión diferente: disponía de turbinas de engranajes. Teniendo en cuenta la experiencia acumulada durante la Primera Guerra Mundial, también se decidió cambiar la composición del armamento: se montaron tres cañones del mismo calibre en el barco y el calibre de los tubos lanzatorpedos se aumentó de 450 mm a 550 mm. El diseño del Enseigne Gabolde sirvió como base para los destructores franceses del periodo de entreguerras."
+msgstr "El Enseigne Gabolde, el tercer barco de clase Enseigne Roux, tenía una unidad de propulsión diferente: disponía de turbinas de engranajes. Teniendo en cuenta la experiencia acumulada durante la Primera Guerra Mundial, también se decidió cambiar la composición del armamento: se montaron tres cañones del mismo calibre en el barco y el calibre de los tubos lanzatorpedos se aumentó de 450 mm a 550 mm. El diseño del Enseigne Gabolde sirvió como base para los destructores franceses del periodo de entreguerras."
 
 msgid "IDS_PFSD102_FULL"
 msgstr "Enseigne Gabolde"
@@ -81667,7 +81667,7 @@ msgid "IDS_PFSD108"
 msgstr "Le Fantasque"
 
 msgid "IDS_PFSD108_DESCR"
-msgstr "Los destructores de escuadra de clase Le Fantasque se desarrollaron para enfrentarse a los cruceros exploradores italianos: necesitaban mayor alcance y cadencia de tiro. El nuevo cañón de calibre 50 modelo 1929 se diseñó según estos requisitos. Con el estallido de la guerra, el Le Fantasque se integró en la fuerza operativa de los barcos más modernos, creada para resistir a los incursores alemanes y a los barcos que violaban el bloqueo. Tras su modernización en EE. UU., el Le Fantasque sirvió en el mar Mediterráneo, participando en el desembarco en Córcega y en la operación Dragón."
+msgstr "Los destructores de escuadra de clase Le Fantasque se desarrollaron para enfrentarse a los cruceros exploradores italianos: necesitaban mayor alcance y cadencia de tiro. El nuevo cañón de calibre 50 modelo 1929 se diseñó según estos requisitos. Con el estallido de la guerra, el Le Fantasque se integró en la fuerza operativa de los barcos más modernos, creada para resistir a los incursores alemanes y a los barcos que violaban el bloqueo. Tras su modernización en EE. UU., el Le Fantasque sirvió en el mar Mediterráneo, participando en el desembarco en Córcega y en la operación Dragón."
 
 msgid "IDS_PFSD108_FULL"
 msgstr "Le Fantasque"
@@ -106420,7 +106420,7 @@ msgid "IDS_PRSB526"
 msgstr "Top Secret"
 
 msgid "IDS_PRSB526_DESCR"
-msgstr "<p>El 28 de octubre de 1943, la Armada de los EE. UU. llevó a cabo en Filadelfia un experimento secreto con el nombre en clave «Proyecto Arcoíris», durante el cual el destructor USS Eldridge se desplazó en el espacio varias decenas de kilómetros. Los servicios secretos intentan hacernos creer que la historia del Experimento Filadelfia no es más que un mito, pero nosotros sabemos la VERDAD.</p><p class=\"p_spacing\"> </p><p>En 1947, poco después del incidente de Roswell, el gobierno continuó con los experimentos. Disponemos de numerosos testimonios de testigos presenciales (que no revelaremos por su seguridad) que afirman haber avistado un crucero de batalla de diseño soviético, que supuestamente nunca se construyó, frente a las costas de Filadelfia, en el lecho seco del lago Groom, así como cerca del Triángulo de las Bermudas.</p><p class=\"p_spacing\"> </p><p>Podemos suponer que el gobierno, utilizando tecnología alienígena en el Área 51, logró descubrir algo inimaginable... Y lo oculta.</p><p class=\"p_spacing\"> </p><p>Me gustaría creerlo. Pero es difícil.</p>"
+msgstr "<p>El 28 de octubre de 1943, la Armada de los EE. UU. llevó a cabo en Filadelfia un experimento secreto con el nombre en clave «Proyecto Arcoíris», durante el cual el destructor USS Eldridge se desplazó en el espacio varias decenas de kilómetros. Los servicios secretos intentan hacernos creer que la historia del Experimento Filadelfia no es más que un mito, pero nosotros sabemos la VERDAD.</p><p class=\"p_spacing\"> </p><p>En 1947, poco después del incidente de Roswell, el gobierno continuó con los experimentos. Disponemos de numerosos testimonios de testigos presenciales (que no revelaremos por su seguridad) que afirman haber avistado un crucero de batalla de diseño soviético, que supuestamente nunca se construyó, frente a las costas de Filadelfia, en el lecho seco del lago Groom, así como cerca del Triángulo de las Bermudas.</p><p class=\"p_spacing\"> </p><p>Podemos suponer que el gobierno, utilizando tecnología alienígena en el Área 51, logró descubrir algo inimaginable... Y lo oculta.</p><p class=\"p_spacing\"> </p><p>Me gustaría creerlo. Pero es difícil.</p>"
 
 msgid "IDS_PRSB526_FULL"
 msgstr "Top Secret"
@@ -106614,13 +106614,13 @@ msgid "IDS_PRSB710_YEAR"
 msgstr "1950"
 
 msgid "IDS_PRSB910"
-msgstr "Nesokrushimyi"
+msgstr "Nesokrushimy"
 
 msgid "IDS_PRSB910_DESCR"
 msgstr "Barco para la primera batalla."
 
 msgid "IDS_PRSB910_FULL"
-msgstr "Nesokrushimyi"
+msgstr "Nesokrushimy"
 
 msgid "IDS_PRSB910_NUMBER"
 msgstr "2"
@@ -124942,7 +124942,7 @@ msgid "IDS_RETRAINING_COST"
 msgstr "Coste de reentrenamiento:"
 
 msgid "IDS_RETRAINING_DISABLE_REASON_SHIP_IS_IN_FORMATION"
-msgstr "El estado «Listo para luchar» está seleccionado. Haz clic en «No listo» para acelerar el reentrenamiento del comandante."
+msgstr "El estado «Listo para la batalla» está seleccionado. Haz clic en «No listo» para acelerar el reentrenamiento del comandante."
 
 msgid "IDS_RETRAINING_FOR"
 msgstr "Reentrenar para el"
@@ -133346,34 +133346,34 @@ msgid "IDS_SET_SIGNALS_RARITY_LEVEL"
 msgstr "Montar todas"
 
 msgid "IDS_SET_UNREADY_DIVISION_FIRST_TO_BUY_MODERNIZATION"
-msgstr "El estado «Listo para luchar» está seleccionado. Haz clic en «No listo» para cambiar las mejoras."
+msgstr "El estado «Listo para la batalla» está seleccionado. Haz clic en «No listo» para cambiar las mejoras."
 
 msgid "IDS_SET_UNREADY_DIVISION_FIRST_TO_CHANGE_CONSUMABLES"
-msgstr "El estado «Listo para luchar» está seleccionado. Haz clic en «No listo» para cambiar los consumibles."
+msgstr "El estado «Listo para la batalla» está seleccionado. Haz clic en «No listo» para cambiar los consumibles."
 
 msgid "IDS_SET_UNREADY_DIVISION_FIRST_TO_CHANGE_WT_TASK"
-msgstr "El estado «Listo para luchar» está seleccionado. Haz clic en «No listo» para cambiar la tarea."
+msgstr "El estado «Listo para la batalla» está seleccionado. Haz clic en «No listo» para cambiar la tarea."
 
 msgid "IDS_SET_UNREADY_DIVISION_FIRST_TO_FREE_CREW_SKILLPOINTS"
-msgstr "El estado «Listo para luchar» está seleccionado. Haz clic en «No listo» para redistribuir las habilidades."
+msgstr "El estado «Listo para la batalla» está seleccionado. Haz clic en «No listo» para redistribuir las habilidades."
 
 msgid "IDS_SET_UNREADY_DIVISION_FIRST_TO_MANAGE_SHIP"
-msgstr "El estado «Listo para luchar» está seleccionado. Haz clic en «No listo» para cambiar el equipamiento del barco."
+msgstr "El estado «Listo para la batalla» está seleccionado. Haz clic en «No listo» para cambiar el equipamiento del barco."
 
 msgid "IDS_SET_UNREADY_DIVISION_FIRST_TO_OPERATE_AUTOPURCHASE"
-msgstr "El estado «Listo para luchar» está seleccionado. Haz clic en «No listo» para gestionar las compras automáticas."
+msgstr "El estado «Listo para la batalla» está seleccionado. Haz clic en «No listo» para gestionar las compras automáticas."
 
 msgid "IDS_SET_UNREADY_DIVISION_FIRST_TO_OPERATE_ECONOMIC_BOOSTS"
-msgstr "El estado «Listo para luchar» está seleccionado. Haz clic en «No listo» para cambiar las bonificaciones económicas."
+msgstr "El estado «Listo para la batalla» está seleccionado. Haz clic en «No listo» para cambiar las bonificaciones económicas."
 
 msgid "IDS_SET_UNREADY_DIVISION_FIRST_TO_OPERATE_EXTERIORS"
-msgstr "El estado «Listo para luchar» está seleccionado. Haz clic en «No listo» para cambiar el exterior del barco."
+msgstr "El estado «Listo para la batalla» está seleccionado. Haz clic en «No listo» para cambiar el exterior del barco."
 
 msgid "IDS_SET_UNREADY_DIVISION_FIRST_TO_OPERATE_MODERNIZATION"
-msgstr "El estado «Listo para luchar» está seleccionado. Haz clic en «No listo» para cambiar las mejoras."
+msgstr "El estado «Listo para la batalla» está seleccionado. Haz clic en «No listo» para cambiar las mejoras."
 
 msgid "IDS_SET_UNREADY_DIVISION_FIRST_TO_OPERATE_SIGNALS"
-msgstr "El estado «Listo para luchar» está seleccionado. Haz clic en «No listo» para cambiar las señales."
+msgstr "El estado «Listo para la batalla» está seleccionado. Haz clic en «No listo» para cambiar las señales."
 
 msgid "IDS_SEVENTH_AMERICAN_ARCSUBCOLLECTION_NAME"
 msgstr "Calificaciones de combate"
@@ -138337,7 +138337,7 @@ msgid "IDS_SKILL_DESC_PLANES_TORPEDO_UW_REDUCED"
 msgstr " "
 
 msgid "IDS_SKILL_DESC_SHOOT_SHIFT_BONUS"
-msgstr "Se reduce la precisión de fuego enemigo contra tu submarino por cada 1 % de capacidad de inmersión consumida."
+msgstr "Se reduce la precisión de fuego enemigo contra tu submarino por cada 1 % de capacidad de inmersión consumida."
 
 msgid "IDS_SKILL_DESC_SMOKE_SCREEN_SETTER"
 msgstr " "
